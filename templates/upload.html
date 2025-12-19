@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>akoria</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="dark-nav" style="background-image: url('/static/bg-record.png');">
+  <nav>
+    <a href="/">Beranda</a>
+    <a href="/upload" class="active">Upload</a>
+    <a href="/compare">Perbandingan</a>
+    <a href="/about">Tentang</a>
+  </nav>
+
+  <div class="center-container">
+
+    <form class="upload-form" action="/upload" method="POST" enctype="multipart/form-data">
+
+      <label for="audioFile">
+        <div class="record-box">
+          PILIH FILE AUDIO (.WAV)
+        </div>
+      </label>
+
+      <input 
+        type="file"
+        id="audioFile"
+        name="audio"
+        accept=".wav"
+        required
+        hidden
+      >
+
+      <button type="submit" class="upload-button">
+        PROSES AUDIO
+      </button>
+
+    </form>
+
+  </div>
+</body>
+</html>

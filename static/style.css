@@ -1,0 +1,213 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: black; /* default: hitam agar cocok dengan home dan record */
+  display: flex;
+  flex-direction: column;
+}
+
+nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  padding: 20px;
+  background: transparent;
+  z-index: 10;
+}
+
+nav a, nav b {
+  text-decoration: none;
+  font-weight: bold;
+  color: black; /* default font navbar hitam */
+}
+
+/* override khusus untuk about page */
+body.about nav a, body.about nav b,
+body.about {
+  color: white;
+}
+
+.center-container {
+  flex: 1;  
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* fix tombol record biar benar-benar di tengah */
+  flex-direction: column;
+  transform: translateY(-30px);
+}
+
+.record-box {
+  background-color: #0245da;
+  border: 3px solid #0245da;
+  width: 250px;
+  height: 100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 15px;
+  color: white; /* font putih pada tombol */
+}
+
+/* HOME */
+.home-container {
+  position: absolute;
+  top: 30%;
+  left: 62%;
+  transform: translateX(-50%);
+  max-width: 40%;
+  color: black;
+  text-align: center;
+}
+
+.home-container h1 {
+  font-size: 95px;
+  margin-bottom: 10px;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; /* jarak antara judul dan by Azra */
+}
+
+.logo-title h1 {
+  font-size: 84px;
+  margin-bottom: 10px;
+  margin-right: 0;
+}
+
+.by-azra {
+  font-size: 17px; /* sama besar dengan <p> */
+  color: black;
+  margin-top: 93px; /* biar sejajar secara visual */
+}
+
+.home-container p {
+  font-size: 18px;
+  margin: 3px 0;
+}
+
+/* ABOUT */
+.about-container {
+  margin-top: -60px;
+  text-align: center;
+}
+
+.about-container h2 {
+  color: #0245da;
+  margin-bottom: 10px;
+}
+
+
+/* about section */
+table {
+  width: 90%;
+  max-width: 800px;
+  margin-top: 20px;
+  margin: 40px auto;
+  border-collapse: collapse;
+  background-color: rgba(0, 0, 0, 0.6);
+  border: 1px solid white;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid white;
+  text-align: center;
+  color: white;
+  font-size: 16px;
+}
+
+/* ===========================
+   COMPARE PAGE
+=========================== */
+
+body.compare {
+  background-image: url("/static/bg-compare.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: black;
+}
+
+.compare-container {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top:-280px;
+}
+
+
+.results-row {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  margin-bottom: 40px;
+  margin-top: 120px;
+}
+
+.result-box {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  width: 350px;
+  height: 300px;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.result-box h1 {
+  color: #0245da;
+  margin-bottom: 10px;
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.result-box h3 {
+  color: #0245da;
+  margin-bottom: 10px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.result-box p {
+  font-size: 20px;
+  color: #013bb9;
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+/* ===========================
+   UPLOAD PAGE
+=========================== */
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.upload-button {
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background-color: #0245da;
+  color: white;
+}

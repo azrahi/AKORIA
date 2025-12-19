@@ -1,0 +1,99 @@
+body {
+  background: url('../static/bg_record.jpg') no-repeat center center/cover;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.compare-container {
+  margin-top: 120px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.results-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.result-box {
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid #00c3ff;
+  border-radius: 15px;
+  padding: 25px;
+  width: 280px;
+  transition: 0.3s;
+  box-shadow: 0 0 20px rgba(0, 195, 255, 0.3);
+}
+
+.result-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 195, 255, 0.6);
+}
+
+.result-box h3 {
+  color: #00c3ff;
+  margin-bottom: 10px;
+}
+
+.result-box p {
+  font-size: 1.1rem;
+  margin: 5px 0;
+}
+
+#back-btn {
+  background: #00c3ff;
+  color: #fff;
+  font-size: 1rem;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#back-btn:hover {
+  background: #0091cc;
+}
+
+/* ✅ Navbar seragam */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.7);
+  padding: 15px 40px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.nav-left {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.nav-right a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-right a:hover {
+  color: #00c3ff;
+}
+
+.nav-right .active {
+  color: #00c3ff;
+}

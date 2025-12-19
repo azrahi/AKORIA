@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>akoria - Perbandingan</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="compare">
+  <nav>
+    <a href="/">Beranda</a>
+    <a href="/upload">Upload</a>
+    <a href="/compare" class="active">Perbandingan</a>
+    <a href="/about">Tentang</a>
+  </nav>
+
+  <div class="compare-container">
+
+    <div class="results-row">
+
+      <div class="result-box">
+        <h1>CNN</h1>
+        <h3>{{ cnn.chord }}</h3>
+        <p>Akurasi: {{ cnn.accuracy }}%</p>
+      </div>
+
+      <div class="result-box">
+        <h1>RNN</h1>
+        <h3>{{ rnn.chord }}</h3>
+        <p>Akurasi: {{ rnn.accuracy }}%</p>
+      </div>
+
+    </div>
+
+  </div>
+</body>
+</html>
